@@ -42,6 +42,13 @@ coverage/
 .stylelintcache
 
 # =========================
+# Codex local artifacts
+# =========================
+.codex-qa/
+.codex-runlogs/
+PROJECT_MAP.md
+
+# =========================
 # OS files
 # =========================
 .DS_Store
